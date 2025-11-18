@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/mathi/work/SponsorBlockServer/**)",
+      "Read(//c/Users/mathi/work/AIBlocker/**)",
+      "Bash(sqlite3:*)",
+      "Bash(winget install:*)",
+      "Bash(where.exe sqlite3)",
+      "Read(//c//**)",
+      "Bash(ls:*)",
+      "Bash(export PATH=\"$PATH:$LOCALAPPDATA/Microsoft/WinGet/Packages/SQLite.SQLite_Microsoft.Winget.Source_8wekyb3d8bbwe\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
